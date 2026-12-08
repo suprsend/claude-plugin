@@ -15,8 +15,8 @@ This repo is the SuprSend plugin for Claude (chat on the web, desktop, and mobil
 
 - **No `bin/` folder and no stdio server.** Both block or break the plugin in chat on claude.ai and in Cowork.
 - **No `${user_config.*}` in the server URL.** Chat ignores such a server.
-- **Only Markdown, text, JSON, YAML, and images in the repo.** The Claude plugin directory refuses a plugin from an unverified organization that ships a `CLAUDE.md`, `CLAUDE.local.md`, or `AGENTS.md`, a `.claude/` folder (settings, commands, agents, rules), or scripts. Keep maintainer notes here, in `CONTRIBUTING.md`. `.gitignore` keeps `.claude/` and `CLAUDE*.md` out.
+- **Only Markdown, text, JSON, YAML, and images in the repo.** The Claude plugin directory refuses a plugin from an unverified organization that ships a `CLAUDE.md`, `CLAUDE.local.md`, or `AGENTS.md`, a `.claude/` folder (settings, commands, agents, rules), scripts, or build files. We keep CI files (`.github/workflows/`) out too, in case the directory counts them as build files. Keep maintainer notes here, in `CONTRIBUTING.md`. `.gitignore` keeps `.claude/` and `CLAUDE*.md` out.
 - **Skill text is neutral and current.** It names only tools that the production server has. When the server adds, renames, or removes a tool that the skill names, change the skill in both repos.
 - **Version:** raise `version` in `plugin.json` for every change that users must get. Claude updates a plugin only when its version changes.
-- Check with `claude plugin validate .` before you push.
+- Check with `claude plugin validate . --profile directory --strict` before you push. The repo has no CI workflow (see the rule above).
 - Never add AI attribution to commits or pull requests.
