@@ -1,8 +1,0 @@
-.DS_Store
-*.zip
-
-# Claude Code files: the plugin directory refuses them (see CONTRIBUTING.md)
-.claude/
-CLAUDE.md
-CLAUDE.local.md
-AGENTS.md
