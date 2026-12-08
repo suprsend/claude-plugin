@@ -1,4 +1,4 @@
-# CLAUDE.md
+# Contributing
 
 This repo is the SuprSend plugin for Claude (chat on the web, desktop, and mobile, Cowork, and Claude Code). Its sibling, [`suprsend/agent-plugin`](https://github.com/suprsend/agent-plugin), is the same plugin in the Agent Plugins format for other clients. Keep the two in step: the skill text (`skills/suprsend/SKILL.md`) is the same file in both repos.
 
@@ -15,6 +15,7 @@ This repo is the SuprSend plugin for Claude (chat on the web, desktop, and mobil
 
 - **No `bin/` folder and no stdio server.** Both block or break the plugin in chat on claude.ai and in Cowork.
 - **No `${user_config.*}` in the server URL.** Chat ignores such a server.
+- **Only Markdown, text, JSON, YAML, and images in the repo.** The Claude plugin directory refuses a plugin from an unverified organization that ships a `CLAUDE.md`, `CLAUDE.local.md`, or `AGENTS.md`, a `.claude/` folder (settings, commands, agents, rules), or scripts. Keep maintainer notes here, in `CONTRIBUTING.md`. `.gitignore` keeps `.claude/` and `CLAUDE*.md` out.
 - **Skill text is neutral and current.** It names only tools that the production server has. When the server adds, renames, or removes a tool that the skill names, change the skill in both repos.
 - **Version:** raise `version` in `plugin.json` for every change that users must get. Claude updates a plugin only when its version changes.
 - Check with `claude plugin validate .` before you push.
