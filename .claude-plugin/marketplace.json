@@ -1,8 +1,7 @@
 {
   "name": "suprsend",
   "owner": {
-    "name": "SuprSend",
-    "email": "support@suprsend.com"
+    "name": "SuprSend"
   },
   "metadata": {
     "description": "The official SuprSend plugin for Claude."
