@@ -1,14 +1,19 @@
 {
   "name": "suprsend",
-  "version": "1.2.4",
-  "description": "SuprSend for Claude: the hosted SuprSend MCP server (users, preferences, tenants, lists, workflows, templates, events, delivery data) and a skill that guides Claude through it.",
+  "displayName": "SuprSend",
+  "version": "1.2.5",
+  "description": "Build, test and debug your notifications from Claude. Set up workflows and templates, manage users and preferences, and find out why a notification didn't reach a user.",
   "author": {
     "name": "SuprSend",
-    "url": "https://suprsend.com"
+    "url": "https://www.suprsend.com"
   },
-  "homepage": "https://github.com/suprsend/claude-plugin",
+  "homepage": "https://docs.suprsend.com/reference/mcp-overview",
   "repository": "https://github.com/suprsend/claude-plugin",
   "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.suprsend.com/reference/mcp-overview",
+  "supportUrl": "https://www.suprsend.com/support",
   "privacyPolicyUrl": "https://www.suprsend.com/privacy",
-  "keywords": ["suprsend", "notifications", "workflows", "templates", "mcp"]
+  "termsOfServiceUrl": "https://www.suprsend.com/terms",
+  "keywords": ["notifications", "notification infrastructure", "workflows", "templates", "in-app inbox", "user preferences", "mcp", "suprsend"]
 }
