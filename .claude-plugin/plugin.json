@@ -1,19 +1,26 @@
 {
   "name": "suprsend",
-  "displayName": "SuprSend",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "Build, test and debug your notifications from Claude. Set up workflows and templates, manage users and preferences, and find out why a notification didn't reach a user.",
   "author": {
     "name": "SuprSend",
-    "url": "https://www.suprsend.com"
+    "url": "https://suprsend.com"
   },
   "homepage": "https://docs.suprsend.com/reference/mcp-overview",
   "repository": "https://github.com/suprsend/claude-plugin",
   "license": "MIT",
-  "icon": "./icon.png",
   "documentationUrl": "https://docs.suprsend.com/reference/mcp-overview",
   "supportUrl": "https://www.suprsend.com/support",
   "privacyPolicyUrl": "https://www.suprsend.com/privacy",
   "termsOfServiceUrl": "https://www.suprsend.com/terms",
-  "keywords": ["notifications", "notification infrastructure", "workflows", "templates", "in-app inbox", "user preferences", "mcp", "suprsend"]
+  "keywords": [
+    "notifications",
+    "notification infrastructure",
+    "workflows",
+    "templates",
+    "in-app inbox",
+    "user preferences",
+    "mcp",
+    "suprsend"
+  ]
 }
