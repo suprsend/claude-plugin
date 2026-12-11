@@ -1,6 +1,6 @@
 ---
 name: suprsend
-description: Work with a SuprSend account through the SuprSend MCP server - users and their channels and preferences, objects, tenants, subscriber lists, broadcasts, workflows, templates, events, delivery logs and analytics (SQL), and the SuprSend docs. Use when the user mentions SuprSend, notifications, workflows, templates, subscriber lists, notification preferences, or delivery data. Before you write a workflow, template content, or SQL, read the matching SuprSend skill from the server (docs_get_skill).
+description: Work with a SuprSend account through the SuprSend MCP server - users and their channels and preferences, objects, tenants, subscriber lists, broadcasts, workflows, templates, events, delivery logs and analytics (SQL), and the SuprSend docs. Use when the user mentions SuprSend, notifications, workflows, templates, subscriber lists, notification preferences, or delivery data.
 license: MIT
 ---
 
@@ -8,21 +8,18 @@ license: MIT
 
 The SuprSend MCP server (`https://mcp.suprsend.com/mcp`) gives you live tools for the user's SuprSend account. The tools are named `<group>_<action>`, for example `users_get` or `workflows_save_draft`. The user signs in with their SuprSend account the first time that you call a tool.
 
-## Read the SuprSend skill first
+## Check your work before you save it
 
-The detailed SuprSend skills are on the server. Read the matching skill before the work that it covers, and follow it:
+The save tools accept content that has errors. Check it first, and fix what the check reports:
 
-- If your client lists SuprSend skills from the server (the MCP Skills extension, `skill://` resources), use them directly.
-- Otherwise, call `docs_get_skill`. It returns the same files.
+| Before you...                                                        | Check with            |
+| -------------------------------------------------------------------- | --------------------- |
+| save workflow JSON with `workflows_save_draft`                       | `workflows_validate`  |
+| save template or variant content with `templates_upsert_variant`     | `templates_validate`  |
+| run SQL with `data_query` when you are not sure of a table or column | `data_validate`       |
+| save a dynamic list query with `lists_upsert`                        | `lists_preview_query` |
 
-| Before you...                                                                                   | Read the skill                       |
-| ----------------------------------------------------------------------------------------------- | ------------------------------------ |
-| write or change workflow JSON (`workflows_save_draft`, `workflows_validate`)                     | `suprsend-workflow-schema`           |
-| write template or variant content (`templates_upsert_variant`, `templates_validate`)             | `suprsend-template-schema`           |
-| write SQL for `data_query`, `data_validate`, or a dynamic list query (`lists_preview_query`)     | `suprsend-semantic-layer`            |
-| answer a how-to or concept question about SuprSend                                              | `suprsend-docs-support`, and `docs_search` |
-
-With `docs_get_skill`, start without a `path`: you get the skill's `SKILL.md` and the list of its other files. Then read the files that you need with `path`, for example `{"skill": "suprsend-semantic-layer", "path": "references/sql-rules.md"}`.
+For a how-to or concept question about SuprSend, search the docs with `docs_search`. Do not put customer data in the search.
 
 ## Rules
 
