@@ -13,6 +13,18 @@ For VS Code, GitHub Copilot, Cursor, ChatGPT and Codex, Kiro, and the other [Age
 
 You need no API key: you sign in with your SuprSend account (OAuth). Admins get every tool; members get the read-only tools. Claude sees only the workspaces that your account can open.
 
+## What the tools can change
+
+Admins get tools that change your SuprSend account, and Claude asks you before it runs one. In plain words, the server's tools can:
+
+- **Send.** Trigger a workflow, track an event, send a broadcast to a whole list, or send a test of a template or a workflow. These send real notifications to real people.
+- **Publish.** Make the draft of a workflow, a template, a schema, the translations, or the preference categories live. What is live is what your users get.
+- **Delete.** Archive a workflow or a template (the tools cannot bring it back), delete a translation file, remove users from a list, remove subscribers from an object, delete properties and channels from a user or an object, reset a user's preferences, and cancel workflow runs and broadcasts that have not finished.
+- **Create and update.** Create and update users, objects, tenants, lists, events, schemas, and preferences; replace all members of a list; switch a workflow or a list sync on or off; add a delivery vendor or replace its configuration, and change which vendor carries your traffic.
+- **Make a file public.** Host an image or a PDF on the SuprSend CDN, where anyone with the link can open it.
+
+The tools make no payment. They do not change who can sign in to your SuprSend account or what role a person has. Members get none of these tools, only the read-only ones.
+
 ## Install
 
 ### Claude on the web, desktop, or mobile, and Cowork
