@@ -10,7 +10,7 @@
     {
       "name": "suprsend",
       "source": "./",
-      "description": "Build, test and debug your notifications from Claude.",
+      "description": "The hosted SuprSend MCP server and a skill that guides Claude through it.",
       "category": "productivity"
     }
   ]
