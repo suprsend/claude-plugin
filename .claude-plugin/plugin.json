@@ -1,8 +1,8 @@
 {
   "name": "suprsend",
   "displayName": "Suprsend",
-  "version": "1.2.7",
-  "description": "Build, test and debug your notifications from Claude. Set up workflows and templates, manage users and preferences, and find out why a notification didn't reach a user. For admins, its tools can send notifications, publish workflows and templates, and delete or archive items in your account.",
+  "version": "1.2.8",
+  "description": "Build, test and debug your notifications from Claude. Set up workflows and templates, manage users and preferences, and find out why a notification didn't reach a user.",
   "author": {
     "name": "SuprSend",
     "url": "https://suprsend.com"
